@@ -2,14 +2,38 @@
 <html lang="en">
 <head>
 	<meta charset="utf-8">
-	<title>Website Template</title>
+	<title>Reel Change</title>
 	<link rel="stylesheet" href="./assets/css/styles.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap" rel="stylesheet">
 </head>
 <body>
 
-	<h1>Website Template</h1>
-	<p>Fork and use this template repo (a.k.a. "boilerplate") for any web project</p>
-	<img src="assets/img/cat.jpg" alt="">
+	<h1>Reel Change</h1>
+		<button id="cast">Go Fishing</button>
+		<div id="progressContainer">
+			<p id="progressText">Cleanliness Progress: 0%</p>
+			<div id="progressBar">
+				<div id="progressFill"></div>
+			</div>
+		</div>
+<div id="popup" class="hidden">
+  <div  id ="catchCard">
+<h2>You caught a ...</h2>
+<img id="catchImage" src="" alt="Your catch">
+<h3 id="catchName"></h3>
+<h4>Did you know?</h4>
+<p id="catchFact"></p>
+<button id="closePopup">Continue</button>
+  </div>
+  </div>
+	<p></p>
+	<div id="water"></div>
+	<img src="assets/img/boat.png" alt="Boat" id="boat">
 
 	<script src="./assets/js/main.js"></script>
 </body>

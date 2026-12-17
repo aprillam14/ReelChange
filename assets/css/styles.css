@@ -1,5 +1,167 @@
-/* styles.css */
 
 * {
-	font-family: Arial;
+	font-family: 'DynaPuff', cursive;
 }
+	h1 {
+		font-size: 100px;
+		margin-top: 2rem;
+		text-align: center;
+		color: #666666;
+	}
+	h2 {
+		font-size: 40px;
+		margin-bottom: 10px;
+		text-align: center;
+		color: #666666;
+		font-family: 'Commissioner', sans-serif;
+	
+	}
+	h4 {
+		font-size: 20px;
+		margin-bottom: 10px;
+		text-align: center;
+		color: #666666;
+		font-family: 'Commissioner', sans-serif;
+	
+	}
+	#popup {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background-color: rgba(0, 0, 0, 0.5);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		z-index: 100;
+	}
+	#popup.hidden {
+		display: none;
+	}
+	#cast {
+		display: block;
+		margin: 0 auto;
+		padding: 20px 50px;
+		font-size: 30px;
+		background-color: #a38add;
+		color: white;
+		border: none;
+		border-radius: 30px;
+		cursor: pointer;
+		
+	}
+	#catchCard {
+    background-color: #f7eee7;
+    padding: 30px;
+    border-radius: 30px;
+    text-align: center;
+    width: 400px;
+    max-width: 80vw;
+    max-height: 85vh;
+    overflow-y: auto;
+    margin: 0 auto;
+    color: #666666;
+}
+	
+	#catchImage {
+		width: 300px;
+		height: auto;
+		border-radius: 10px;
+	}
+	#catchCard h2 {
+		font-size: 24px;
+		margin-bottom: 0px;
+	}
+	#catchName {
+		font-size: 40px;
+		margin-bottom: 0px;
+	}
+	#catchFact {
+		font-size: 16px;
+		margin-bottom: 10px;
+		margin-top: 0px;
+		font-family: 'Commissioner', sans-serif;
+	}
+	#closePopup {
+		padding: 10px 20px;
+		font-size: 16px;
+		background-color: #a38add;
+		color: white;
+		border: none;
+		border-radius: 5px;
+		cursor: pointer;
+	}
+
+body {
+	background-color: #f7eee7;
+	background-image: url('../img/background.png');
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+	height: 100vh;
+	overflow: hidden;
+	margin: 0;
+	padding: 0;
+}
+#water {
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	height: 50vh;
+
+	background-image: url('../img/water0.png');
+	background-repeat: repeat-x;
+	background-position: bottom;
+	background-size: 100% 100%;
+}
+	#boat {
+		position: fixed;
+		bottom: 5vh;
+		animation: floating 3s ease-in-out infinite;
+		width: 400px;
+		height: auto;
+	}
+		@keyframes floating {
+			0%, 100% {
+				transform: translateY(0) rotate(-2deg);
+			}
+			50% {
+				transform: translateY(-10px) rotate(2deg);
+			}
+		}
+	#progressContainer {
+			width: 80%;
+			margin: 0px auto;	
+			position: fixed;
+			bottom: 40px;
+			left: 50%;
+			transform: translateX(-50%);
+			color: #ffffff;
+			text-align: center;
+			font-family: 'Commissioner', sans-serif;
+			z-index: 1;
+	}
+	#progressBar {
+		width: 50%;
+		height: 30px;
+		margin: 0 auto;
+		background-color: #f7eee7;
+		border-radius: 15px;
+		overflow: hidden;
+	}
+	#progressText {
+	font-family: 'Commissioner', sans-serif;
+		margin-bottom: 10px;
+		font-size: 18px;
+	}
+	
+	#progressFill {
+		height: 100%;
+		width: 0%;
+		background-color: #a38add;
+		border-radius: 15px;
+		transition: width 0.5s ease-in-out;
+	
+	}
